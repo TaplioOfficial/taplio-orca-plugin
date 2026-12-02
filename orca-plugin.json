@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "execution": "declarative",
+  "id": "taplio-for-linkedin",
+  "name": "Taplio for LinkedIn",
+  "version": "1.0.0",
+  "description": "Gives the agents Orca launches the Taplio MCP server: draft, schedule and publish LinkedIn posts, find post ideas and leads, comment and like, and read your LinkedIn analytics. Sign in with your Taplio account; nothing is posted until you confirm.",
+  "author": { "name": "Taplio", "url": "https://taplio.com" },
+  "repository": "https://github.com/TaplioOfficial/taplio-orca-plugin",
+  "license": "MIT",
+  "homepage": "https://taplio.com",
+  "icon": "assets/icon.png",
+  "cover": {
+    "path": "assets/cover.jpg",
+    "alt": "The Taplio MCP page: Run your LinkedIn by talking to your AI, with the server URL https://mcp.taplio.com and a Copy button."
+  },
+  "engines": { "orca": ">=1.4.276" },
+  "contributes": {
+    "mcpServers": [{ "name": "taplio", "url": "https://mcp.taplio.com/" }]
+  },
+  "capabilities": []
+}
